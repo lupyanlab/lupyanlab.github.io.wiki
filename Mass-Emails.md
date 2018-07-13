@@ -1,0 +1,1 @@
+1. Create a UW Digital ID. Search "Request UW Digital ID" in the DoIT Knowledge Base: <https://kb.wisc.edu/>
